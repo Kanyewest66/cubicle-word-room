@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 174" width="360" height="174" role="img" aria-label="不想到一起就无法走出的房间 - 方案一：杂志大小字加荧光底衬">
+  <defs>
+    <style>
+      .t-light {
+        font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        font-weight: 400;
+        fill: #5C564E;
+      }
+      .t-bold {
+        font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        font-weight: 900;
+        fill: #121212;
+      }
+    </style>
+  </defs>
+
+  <!-- 第 1 行：不 [想到一起] -->
+  <g id="line-1">
+    <!-- 柔粉荧光笔半高底衬 -->
+    <rect x="34" y="32" width="182" height="22" rx="11" fill="#F4BDE1" transform="rotate(-1.2 125 43)" />
+    <text x="4" y="48" font-size="24" class="t-light">不</text>
+    <text x="38" y="49" font-size="42" letter-spacing="1" class="t-bold">想到一起</text>
+  </g>
+
+  <!-- 第 2 行：就 [无法走出] -->
+  <g id="line-2">
+    <!-- 暖黄荧光笔半高底衬 -->
+    <rect x="52" y="90" width="184" height="22" rx="11" fill="#F6D766" transform="rotate(1 144 101)" />
+    <text x="22" y="106" font-size="24" class="t-light">就</text>
+    <text x="56" y="107" font-size="42" letter-spacing="1" class="t-bold">无法走出</text>
+  </g>
+
+  <!-- 第 3 行：的 房 间 + 抹茶绿收尾圆点 -->
+  <g id="line-3">
+    <text x="6" y="154" font-size="25" letter-spacing="5" class="t-light">的房间</text>
+    <circle cx="106" cy="146" r="5.5" fill="#9EB873" />
+    <line x1="122" y1="146" x2="236" y2="146" stroke="#121212" stroke-opacity="0.16" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+</svg>

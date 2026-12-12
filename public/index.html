@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F6F2E9" />
+    <title>不想到一起就无法走出的房间</title>
+    <link rel="stylesheet" href="/styles.css?v=7" />
+  </head>
+  <body>
+    <div id="app-shell" class="app-shell">
+      <!-- Top Sage Scallop Decoration (Home only via class) -->
+      <div class="top-scallop" aria-hidden="true">
+        <svg viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M0 0H220V16C205 16 202 35 186 35C170 35 166 19 150 22C136 25 135 48 110 48C85 48 84 25 70 22C54 19 50 35 34 35C18 35 15 16 0 16V0Z"
+            fill="#9EB873"
+          />
+        </svg>
+      </div>
+
+      <!-- Minimal Floating Top Bar -->
+      <header class="top-bar">
+        <div class="top-bar-left" id="top-bar-left"></div>
+        <div class="top-bar-right">
+          <button
+            id="btn-sound-toggle"
+            class="icon-pill-btn"
+            type="button"
+            aria-label="切换音效开关"
+            title="切换音效开关"
+          >
+            <span id="sound-icon"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Screen Mount -->
+      <main id="screen-root" class="screen-root"></main>
+
+      <!-- Cubicle Door Theater Overlay (3-2-1 Countdown & Door Parting) -->
+      <div id="door-theater" class="door-theater hidden" aria-live="assertive">
+        <div class="door-leaf door-leaf-left">
+          <div class="door-slats"></div>
+          <div class="door-badge door-badge-left" id="door-name-left">左隔间</div>
+          <div class="door-knob"></div>
+        </div>
+        <div class="door-leaf door-leaf-right">
+          <div class="door-slats"></div>
+          <div class="door-badge door-badge-right" id="door-name-right">右隔间</div>
+          <div class="door-knob"></div>
+        </div>
+        <div class="door-center-stage" id="door-center-stage">
+          <div class="countdown-burst">
+            <svg class="burst-svg" viewBox="0 0 160 160" aria-hidden="true">
+              <path
+                d="M80 6C91 6 95 21 105 25C115 29 128 20 136 28C144 36 135 49 139 59C143 69 156 71 156 82C156 93 143 96 139 106C135 116 143 129 135 137C127 145 114 136 104 140C94 144 91 156 80 156C69 156 66 144 56 140C46 136 33 145 25 137C17 129 25 116 21 106C17 96 4 93 4 82C4 71 17 69 21 59C25 49 16 36 24 28C32 20 45 29 55 25C65 21 69 6 80 6Z"
+                fill="#F6D766"
+              />
+            </svg>
+            <span class="countdown-digit" id="countdown-digit">3</span>
+          </div>
+          <div class="countdown-caption" id="countdown-caption">打开隔间门</div>
+        </div>
+      </div>
+
+      <!-- Modal Layer (Private Reason Drawer / Poster Preview / History Words) -->
+      <div id="modal-root" class="modal-root hidden"></div>
+
+      <!-- Toast Notification -->
+      <div id="toast-root" class="toast-root" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="/js/app.js?v=7"></script>
+  </body>
+</html>

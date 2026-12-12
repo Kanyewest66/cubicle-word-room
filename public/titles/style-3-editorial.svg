@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 176" width="360" height="176" role="img" aria-label="不想到一起就无法走出的房间 - 方案三：极简展报大小字混排">
+  <defs>
+    <style>
+      .t-light {
+        font-family: "Songti SC", "STSong", "Noto Serif SC", "PingFang SC", "Microsoft YaHei", serif;
+        font-weight: 400;
+        fill: #5B554D;
+      }
+      .t-bold {
+        font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        font-weight: 900;
+        fill: #121212;
+      }
+    </style>
+  </defs>
+
+  <!-- 第 1 行：小号衬线「不」+ 大号黑体「想到一起」 -->
+  <g id="line-1">
+    <text x="4" y="42" font-size="22" class="t-light">不</text>
+    <text x="34" y="49" font-size="44" letter-spacing="-0.5" class="t-bold">想到一起</text>
+  </g>
+
+  <!-- 第 2 行：缩进「就」+ 大号黑体「无法走出」 -->
+  <g id="line-2">
+    <line x1="6" y1="97" x2="34" y2="97" stroke="#121212" stroke-opacity="0.28" stroke-width="1.5" />
+    <text x="44" y="102" font-size="22" class="t-light">就</text>
+    <text x="74" y="108" font-size="44" letter-spacing="-0.5" class="t-bold">无法走出</text>
+  </g>
+
+  <!-- 第 3 行：宽字距「的房间」+ 极细平衡线 -->
+  <g id="line-3">
+    <text x="6" y="156" font-size="24" letter-spacing="7" class="t-light">的房间</text>
+    <line x1="108" y1="148" x2="248" y2="148" stroke="#121212" stroke-opacity="0.22" stroke-width="1.4" />
+    <rect x="256" y="143" width="10" height="10" rx="2" fill="#121212" />
+  </g>
+</svg>

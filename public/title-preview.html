@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>标题视觉方案对比 - 不想到一起就无法走出的房间</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 28px 20px 48px;
+        background: #e9e2d4;
+        color: #121212;
+        font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+      }
+      .page-head {
+        max-width: 1180px;
+        margin: 0 auto 24px;
+      }
+      .page-head h1 {
+        margin: 0 0 6px;
+        font-size: 24px;
+        font-weight: 900;
+      }
+      .page-head p {
+        margin: 0;
+        font-size: 14px;
+        color: #5c564e;
+      }
+      .grid {
+        max-width: 1180px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 24px;
+      }
+      .phone-card {
+        position: relative;
+        background: #f6f2e9;
+        border-radius: 34px;
+        padding: 58px 24px 28px;
+        box-shadow: 0 18px 46px rgba(18, 18, 18, 0.12), 0 0 0 1px rgba(18, 18, 18, 0.06);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .top-scallop {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 190px;
+      }
+      .badge-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .option-tag {
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: #121212;
+        color: #f6d766;
+        font-size: 12px;
+        font-weight: 800;
+      }
+      .file-link {
+        font-size: 12px;
+        color: #6b655d;
+        text-decoration: none;
+        font-family: ui-monospace, Consolas, monospace;
+      }
+      .file-link:hover {
+        text-decoration: underline;
+      }
+      .svg-stage {
+        padding: 6px 0;
+      }
+      .svg-stage img {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        display: block;
+      }
+      .subtitle-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: #121212;
+        color: #f6f2e9;
+        font-size: 12px;
+        font-weight: 600;
+        align-self: flex-start;
+      }
+      .subtitle-pill .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #f6d766;
+      }
+      .desc {
+        margin: 2px 0 0;
+        font-size: 13px;
+        line-height: 1.55;
+        color: #555048;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-head">
+      <h1>首页标题 3 套 SVG 方案对比</h1>
+      <p>均严格保留「想到一起」「无法走出」加粗、其余字不加粗。每个标题都是独立 SVG 文件，可随时调整字号、配色、倾斜角度或直接替换进首页与海报。</p>
+    </div>
+
+    <div class="grid">
+      <section class="phone-card">
+        <svg class="top-scallop" viewBox="0 0 220 56" fill="none">
+          <path d="M0 0H220V16C205 16 202 35 186 35C170 35 166 19 150 22C136 25 135 48 110 48C85 48 84 25 70 22C54 19 50 35 34 35C18 35 15 16 0 16V0Z" fill="#9EB873" />
+        </svg>
+        <div class="badge-row">
+          <span class="option-tag">方案 1 · 推荐</span>
+          <a class="file-link" href="/titles/style-1-highlighter.svg" target="_blank">style-1-highlighter.svg</a>
+        </div>
+        <div class="svg-stage">
+          <img src="/titles/style-1-highlighter.svg" alt="方案一：杂志大小字加荧光底衬" />
+        </div>
+        <div class="subtitle-pill"><span class="dot"></span>321打开隔间门，想到一起才能走出房间</div>
+        <p class="desc"><strong>杂志大小字 + 荧光笔底衬</strong>：细字略小更透气，关键词下方压一条柔粉/暖黄半高色带，既有手绘感又不抢下方卡片风头。</p>
+      </section>
+
+      <section class="phone-card">
+        <svg class="top-scallop" viewBox="0 0 220 56" fill="none">
+          <path d="M0 0H220V16C205 16 202 35 186 35C170 35 166 19 150 22C136 25 135 48 110 48C85 48 84 25 70 22C54 19 50 35 34 35C18 35 15 16 0 16V0Z" fill="#9EB873" />
+        </svg>
+        <div class="badge-row">
+          <span class="option-tag">方案 2</span>
+          <a class="file-link" href="/titles/style-2-stickers.svg" target="_blank">style-2-stickers.svg</a>
+        </div>
+        <div class="svg-stage">
+          <img src="/titles/style-2-stickers.svg" alt="方案二：彩色几何贴纸风" />
+        </div>
+        <div class="subtitle-pill"><span class="dot"></span>321打开隔间门，想到一起才能走出房间</div>
+        <p class="desc"><strong>彩色几何标签贴纸风</strong>：用双人同款柔粉 &amp; 天蓝圆角贴纸包住两个加粗关键词，和下方「彩色几何活动卡」风格统一感最强。</p>
+      </section>
+
+      <section class="phone-card">
+        <svg class="top-scallop" viewBox="0 0 220 56" fill="none">
+          <path d="M0 0H220V16C205 16 202 35 186 35C170 35 166 19 150 22C136 25 135 48 110 48C85 48 84 25 70 22C54 19 50 35 34 35C18 35 15 16 0 16V0Z" fill="#9EB873" />
+        </svg>
+        <div class="badge-row">
+          <span class="option-tag">方案 3</span>
+          <a class="file-link" href="/titles/style-3-editorial.svg" target="_blank">style-3-editorial.svg</a>
+        </div>
+        <div class="svg-stage">
+          <img src="/titles/style-3-editorial.svg" alt="方案三：极简展报大小字混排" />
+        </div>
+        <div class="subtitle-pill"><span class="dot"></span>321打开隔间门，想到一起才能走出房间</div>
+        <p class="desc"><strong>极简展报大小字混排</strong>：不加任何底色块，用小号衬线细字 + 错落缩进 + 极细参考线平衡重心，克制干净像展览海报。</p>
+      </section>
+    </div>
+  </body>
+</html>

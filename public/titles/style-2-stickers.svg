@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 184" width="360" height="184" role="img" aria-label="不想到一起就无法走出的房间 - 方案二：彩色几何贴纸风">
+  <defs>
+    <style>
+      .t-light {
+        font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        font-weight: 400;
+        fill: #4E4A44;
+      }
+      .t-bold {
+        font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+        font-weight: 900;
+        fill: #121212;
+      }
+    </style>
+  </defs>
+
+  <!-- 第 1 行：不 + 柔粉微倾贴纸【想到一起】 -->
+  <g id="line-1">
+    <text x="6" y="48" font-size="25" class="t-light">不</text>
+    <g transform="rotate(-2.4 134 38)">
+      <rect x="40" y="10" width="186" height="54" rx="20" fill="#F4BDE1" />
+      <text x="133" y="49" text-anchor="middle" font-size="35" letter-spacing="2" class="t-bold">想到一起</text>
+    </g>
+    <!-- 暖黄小星点装饰 -->
+    <circle cx="244" cy="22" r="7" fill="#F6D766" />
+  </g>
+
+  <!-- 第 2 行：就 + 天蓝微倾贴纸【无法走出】 -->
+  <g id="line-2">
+    <text x="20" y="112" font-size="25" class="t-light">就</text>
+    <g transform="rotate(1.8 150 102)">
+      <rect x="54" y="74" width="188" height="54" rx="20" fill="#BCCDF2" />
+      <text x="148" y="113" text-anchor="middle" font-size="35" letter-spacing="2" class="t-bold">无法走出</text>
+    </g>
+  </g>
+
+  <!-- 第 3 行：的房间 + 精致短横线 -->
+  <g id="line-3">
+    <rect x="8" y="153" width="28" height="3" rx="1.5" fill="#121212" />
+    <text x="46" y="164" font-size="26" letter-spacing="4" class="t-light">的房间</text>
+    <circle cx="148" cy="155" r="4.5" fill="#9EB873" />
+  </g>
+</svg>

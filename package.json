@@ -1,0 +1,14 @@
+{
+  "name": "cant-leave-until-same-word",
+  "version": "1.0.0",
+  "description": "不想到一起就无法走出的房间 —— 双人闭门联想撞词游戏",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
